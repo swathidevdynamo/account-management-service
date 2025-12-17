@@ -63,10 +63,10 @@ Content-Type: application/json
 **Request Body**:
 ```json
 {
-  "name": "Swathi Munnangi",
-  "email": "swathi.munnangi@example.com",
+  "name": "Alice Smith",
+  "email": "alice.smith@example.com",
   "phone": "1213131313",
-  "address": "Karlstrasse 12, Reutlingen",
+  "address": "123 Main St ",
   "initial_deposit": 500.00
 }
 ```
@@ -280,7 +280,7 @@ The application uses **SQLite** by default (stored as `account_management.db`).
 ---
 
 ## creation of accounts, transfer transactions are ACID compliant. 
-## Idempotency implemented for "trasfers" using in-memory cache not to perform concurrent transactions. 
+## Idempotency implemented for "transfers" using in-memory cache not to perform concurrent transactions. 
 ## Idempotent key is normally set as UUID from clients directly.
 
 ### Architecture flow
